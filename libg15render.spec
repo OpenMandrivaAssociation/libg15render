@@ -9,6 +9,11 @@ License:        GPLv2+
 Group:          System/Libraries
 URL:            https://g15tools.sourceforge.net/
 Source0:        http://downloads.sourceforge.net/g15tools/libg15render-%{version}.tar.bz2
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  pkgconfig(freetype2)
 BuildRequires:  g15-devel
 BuildRequires:  doxygen
